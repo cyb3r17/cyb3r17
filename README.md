@@ -1,1 +1,1 @@
-world's best computer vision engineer \
+world's best computer vision engineer
